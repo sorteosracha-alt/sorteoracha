@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteos de [Tu Nombre de TikTok]</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        :root {
+            --primary-color: #25D4F0; /* Color TikTok */
+            --secondary-color: #FF0050; /* Color secundario TikTok */
+            --background-color: #121212;
+            --card-bg-color: #1E1E1E;
+            --text-color: #FFFFFF;
+            --text-muted-color: #AAAAAA;
+            --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--background-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            background-color: var(--card-bg-color);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+
+        /* --- SECCIÓN DE CABECERA --- */
+        .header {
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.2em;
+            font-weight: 800;
+            background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 0;
+        }
+
+        .header p {
+            color: var(--text-muted-color);
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+
+        /* --- SECCIÓN DE ENLACES (AFILIADOS) --- */
+        .links-section {
+            margin-bottom: 30px;
+        }
+
+        .links-section h2 {
+            font-size: 1.3em;
+            margin-bottom: 20px;
+            color: var(--text-color);
+        }
+
+        .affiliate-button {
+            display: block;
+            width: 100%;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            background-color: #333;
+            color: var(--text-color);
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 1em;
+            font-weight: 600;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            border: 1px solid #444;
+        }
+
+        .affiliate-button:hover {
+            background-color: #444;
+            transform: translateY(-2px);
+        }
+        
+        /* --- SECCIÓN DE REGLAS DEL SORTEO --- */
+        .rules-section {
+            text-align: left;
+            background-color: #2A2A2A;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .rules-section h2 {
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .rules-section ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .rules-section li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .rules-section li::before {
+            content: '✓';
+            color: var(--primary-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+            top: 1px;
+        }
+
+        /* --- SECCIÓN DE ADSENSE --- */
+        .adsense-section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px dashed var(--text-muted-color);
+            border-radius: 10px;
+            color: var(--text-muted-color);
+            font-size: 0.9em;
+        }
+
+        /* --- PIE DE PÁGINA --- */
+        .footer {
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: var(--text-muted-color);
+        }
+
+        .footer a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- CABECERA -->
+        <header class="header">
+            <h1>Sorteos Semanales</h1>
+            <p>¡Participa gratis y gana premios increíbles!</p>
+        </header>
+
+        <!-- SECCIÓN DE ENLACES DE AFILIADOS -->
+        <section class="links-section">
+            <h2>🔥 Apoya el Canal</h2>
+            <p style="font-size: 0.9em; color: var(--text-muted-color); margin-bottom: 20px;">Estos enlaces me ayudan a seguir organizando sorteos. ¡Gracias!</p>
+            
+            <!-- EDITA ESTOS BOTONES -->
+            <a href="AQUI_VA_TU_ENLACE_DE_AFILIADO_1" class="affiliate-button" target="_blank">🎧 "anuncio"</a>
+            <a href="AQUI_VA_TU_ENLACE_DE_AFILIADO_2" class="affiliate-button" target="_blank">👕 "anuncio"</a>
+            <a href="AQUI_VA_TU_ENLACE_DE_AFILIADO_3" class="affiliate-button" target="_blank">📱 "anuncio"</a>
+            <!-- FIN DE LA EDICIÓN -->
+        </section>
+
+        <!-- SECCIÓN DE REGLAS DEL SORTEO -->
+        <section class="rules-section">
+            <h2>📜 Bases del Sorteo</h2>
+            <ul>
+                <li><strong>Premio:</strong> se decidira en el live.</li>
+                <li><strong>Participación:</strong> enviame una captura con tu racha i participaras en el sorteo "Racha de Premios".</li>
+                <li><strong>Sorteo:</strong> El ganador se elegirá al azar entre los participantes mediante un sorteo en directo todos los viernes a las 20:00h (CET).</li>
+                <li><strong>Notificación:</strong> El ganador será contactado por TikTok DM y deberá responder en 24 horas.</li>
+                <li><strong>Importante:</strong> Esta promoción no está patrocinada, respaldada ni administrada por TikTok.</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN PARA ADSENSE -->
+        <!-- 
+            PASO 1: Copia el código de tu anuncio de Google AdSense.
+            PASO 2: Pégalo dentro de esta sección, reemplazando este comentario.
+        -->
+        <section class="adsense-section">
+            <!-- PEGA EL CÓDIGO DE ADSENSE AQUÍ -->
+            <p>Espacio publicitario</p>
+        </section>
+        <!-- FIN DE LA SECCIÓN ADSENSE -->
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="footer">
+            <p>¿Aún no me sigues? ¡Únete a la comunidad!</p>
+            <a href="https://www.tiktok.com/@TUNOMBREDEUSUARIO" target="_blank">Sígueme en TikTok</a>
+        </footer>
+
+    </div>
+
+</body>
+</html>
